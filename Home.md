@@ -5,60 +5,7 @@ Nuestro proyecto FilesRepoJ&L está diseñado para usuarios que requieren almace
 
 Por otra parte se implementó una carpeta fija al cliente en donde a este se le permite elegir una carpeta y poder agregar los archivos que necesite alojar en el servidor, de esta manera se pretende que los clientes puedan agilizar el proceso de subida de los archivos y así garantizar mayor robustez de la aplicación.
 
-## Historias de usuario.🧍‍♂️
-**-Título:** Alojamientos de archivos.
 
-**-Descripción:** como usuario quiero poder almacenar archivos de manera remota para mantenerlos en un lugar más seguro.
-
-**------------------------------------------------------------------------------------------------------**
-
-**-Título:** Alojamientos de archivos.
-
-**-Descripción:** como usuario quiero poder almacenar archivos de manera remota para no cargar la memoria de mi máquina de manera excesiva.
-
-**-----------------------------------------------------------------------------------------------------**
-
-**-Título:** Recuperación de archivos.
-
-**-Descripción:** como usuario quiero poder recuperar archivos de un servidor remoto para poder visualizarlos y manipularlos.
-
-**------------------------------------------------------------------------------------------------------**
-
-**-Título:** Vistas de archivos.
-
-**-Descripción:** como usuario quiero poder visualizar mis archivos alojados en el servidor remoto para un control y verificación de los archivos existentes.
-
-**------------------------------------------------------------------------------------------------------**
-
-**-Título:** Seguridad de archivos.
-
-**-Descripción:** como usuario quiero poder tener la confianza de que mis archivos están en un lugar seguro poder accesarlos en cualquier momento sin ningún problema.
-
-**------------------------------------------------------------------------------------------------------**
-
-**-Título:** Disponibilidad.
-
-**-Descripción:** como usuario quiero poder accesar a mis archivos en cualquier momento sin ninguna distracción para utilizarlos exactamente en el momento que los necesito.
-
-**--------------------------------------------------------------------------------------------------------**
-
-**-Título:** Seguridad de datos.
-
-**-Descripción:** como usuario quiero sentirme seguro de que los datos o la información que se le envie al servidor vaya encriptada, y de esta manera no ser víctima de alguna estafa.
-
-**--------------------------------------------------------------------------------------------------------**
-
-**-Título:** Tener una carpeta fija.
-
-**-Descripción:** como usuario quiero tener una carpeta fija, en la que yo pueda agregar archivos a una carpeta y este me envíe de una vez esos archivos al servidor, ya que por tema de tiempo me es más sencillo de esta manera, y así no tener que estar accediendo a la plataforma para enviar mis archivos.
-
-**--------------------------------------------------------------------------------------------------------**
-
-**-Título:** Tener una carpeta fija y eliminar archivos.
-
-**-Descripción:** como usuario quiero además de poder tener una carpeta fija y subir mis archivos, deseeo poder quitar archivos de ella y que de una vez se me borren en el servidor, de esta manera ahorrarme tiempo.
-
-**--------------------------------------------------------------------------------------------------------**
 ## Esquema de base de Datos
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/esquema.png)
