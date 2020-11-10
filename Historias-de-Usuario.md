@@ -1,6 +1,8 @@
 Cliente:
 
 1. Registrar Usuario: 
-> Yo como usuario **quiero** registrarme con mi nombre **para** tener acceso al servidor detector de virus
-2. Programar Busqueda: 
-> Yo como usuario **quiero** programar busqueda de virus **para** que se realice a una hora deseada y no hacerlo manual
+> Como usuario **quiero** registrarme con mi nombre **para** tener acceso al servidor detector de virus.
+2. Registrar Ejecutar Análisis: 
+> Como usuario **quiero** ejecutar análisis manuealmente **para** comprobar que no hayan archivos peligrosos.
+3. Programar Análisis: 
+> Como usuario **quiero** programar análisis **para** que se realice a una hora deseada y no hacerlo manualmente.
