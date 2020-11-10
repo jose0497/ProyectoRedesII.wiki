@@ -12,23 +12,27 @@ Nuestro proyecto Detectando Virus está diseñado para usuarios que desean detec
 
 Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor específicamente la clase "Server" o bien darle ejecutar al proyecto "Servidor" el  cual nos despliega la siguiente pantalla:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/8C.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/serverPrincipal.png)
 
 De esta manera el servidor ya estará corriendo en nuestro sistema, esperando cualquier petición de un cliente para aceptarlo y quedar pendiente a las peticiones deseadas por el cliente. 
 
 Otra de las funcionalidades del servidor es poder ver los registros de archivos detectados como potencialmente peligrosos por parte de los clientes, para ellos debe presionar el botón "VER DETECCIONES" y se desplegará la siguiente ventana:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/1.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/serverDetecciones.png)
 
 De esta manera se mostrará el nombre del cliente, el archivo detectado como peligros y finalmente se muestran los hash de cada archivo.
 
 En el lado del Cliente, debemos ejecutar la clase "Client" o bien ejecutar todo el proyecto "Cliente" la cual nos despliega la siguiente pantalla:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/7C.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientPrincipal.png)
 
 En esta debemos indicar la IP del servidor, la misma que el servidor digita en su ventana. Al pulsar "OK" se nos muestra la siguiente pantalla:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/3C.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientIngresar.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientProgramar.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetecciones.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetecciones.png)
+
 
 En esta pantalla anterior debemos indicar el nombre de usuario y contraseña para validar si existe ese usuario en el servidor. Si existe se muestra la siguiente pantalla:
 
