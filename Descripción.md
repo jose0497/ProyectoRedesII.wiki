@@ -1,9 +1,7 @@
 # Detectando Virus 📤📥
 
 ## Descripción. 📃
-Nuestro proyecto FilesRepoJ&L está diseñado para usuarios que requieren almacenar archivos de manera remota con el fin de tenerlos en un lugar seguro y poder accesarlos cuando los necesitemos. Este software permite almacenar cualquier tipo de archivo en el servidor. Para que el servidor le de un lugar específico de almacenamiento a cada cliente es necesario que este servidor realice el registro correspondiente de cada cliente. Esto lo implementamos utilizando una base de datos MySQL y que está alojada en un servidor de la Universidad de Costa Rica. Una vez el servidor tenga los clientes registrados entonces el cliente ya puede hacer peticiones. El cliente debe iniciar con un nombre de usuario y contraseña dadas por el servidor. Seguidamente el cliente debe seleccionar el archivo a subir y el servidor se encargará de asignarle una carpeta para el debido almacenamiento. El cliente puede seguir subiendo archivos o bien solicitar al servidor determinado archivo para alguna manipulación.
-
-Por otra parte se implementó una carpeta fija al cliente en donde a este se le permite elegir una carpeta y poder agregar los archivos que necesite alojar en el servidor, de esta manera se pretende que los clientes puedan agilizar el proceso de subida de los archivos y así garantizar mayor robustez de la aplicación.
+Nuestro proyecto Detectando Virus está diseñado para usuarios que desean detectar en sus archivos la presencia de algún archivo malicioso. Este software le permite al cliente poder conectarse a un servidor, este le envía una lista de firmas que son consideradas peligrosas. El cliente al tener sus archivos, compara las firmas de estos con las firmas que le envía el servidor. Si alguna firma es detectada e estos archivos entonces el archivo es movido a un directorio aparte para que no contagie a los otros archivos del virus. El cliente envía la información de la firma detectada al servidor para que este lleve el control de estas detecciones.
 
 
 ## Esquema de base de Datos
