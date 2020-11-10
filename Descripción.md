@@ -42,28 +42,10 @@ Si queremos escanear nuestro dispositivo en una determinada fecha y hora presion
 
 En este espacio, debemos ingresar la fecha y la hora en la que deseamos que empiece la revisión del sistema, una vez que completamos estos espacios pulsamos el botón "Aceptar" de esta manera nuestro sistema queda configurado para escanear nuestro equipo en una determinada fecha.
 
+Las siguientes dos imágenes muestran como el cliente interactúa con el servidor, para ello se muestran mensajes en la pantalla. Por otra parte le permite al usuario identificar que se detectó algún archivo malicioso o si por el contrario nuestro equipo está libre de infecciones.
+
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetectado.PNG)
+
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetectado.PNG)
 
 
-En esta pantalla anterior debemos indicar el nombre de usuario y contraseña para validar si existe ese usuario en el servidor. Si existe se muestra la siguiente pantalla:
-
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/menu.png)
-
-En esta pantalla anterior podemos elegir si subimos un archivo al servidor o si vemos los archivos que ya hemos subido. Si elegimos "Subir archivo" nos muestra la siguiente pantalla:
-
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/5C.png)
-
-En esta pantalla elegimos el archivo que queremos subir al servidor y presionamos el botón "Subir" para que ese archivo viaje al servidor y se aloje en nuestra carpeta, debemos esperar a que se realice el envío, por lo que debemos esperar que el sistemas nos notifique, para asegurarnos que se suba correctamente.
-
-Por otra parte, si presionamos la opción de "Ver Archivos Subidos", se nos mostrará la siguiente pantalla en la que nos aparecen todos los archivos que anteriormente hemos enviado al servidor. Podemos elegir uno de ellos y darle descargar y este se nos guardará en la carpeta de nuestro proyecto cliente, debemos esperar a que el sistema nos indique que se descargo en archivo correctamente.
-
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/6C.png)
-
-Finalmente, el cliente tiene la opción de poder elegir una carpeta fija en la cual va a poder agregar los archivos que desea a lojar en el servidor, por lo que no deberá elegir el archivo que desea subir, nada más lo agrega a esta carpeta. Otra de las ventajas que se rescatan de esta carpeta es que el cliente puede elimar los archivos de la carpeta y dirrectamente se elimina en el servidor.
-
-Cabe aclarar que esta carpeta al ser fija no se debe cambiar, si lo hace, la carpeta que selecciona sube todos los archivos que esta tiene y se eliminan actomáticamente los de la antigua carpeta.
-
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/seleccionarCarpetaCliente.png)
-
-Cabe destacar que nuestra implementación se ejecutó con localhost, pero si se desea implementar en distintas máquinas debemos indicar la IP. Podemos utilizar la ventana de comandos para verificar la IP. Si utilizamos Windows podemos ver la IP mediante el comando "ipconfig".
