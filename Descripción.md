@@ -10,7 +10,7 @@ Nuestro proyecto Detectando Virus está diseñado para usuarios que desean detec
 
 ## Detalles del funcionamiento de la aplicación.
 
-Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor específicamente la clase "Server" o bien darle ejecutar al proyecto "Servidor" el  cual nos despliega la siguiente pantalla:
+Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor específicamente la clase "Server" o el cual nos despliega la siguiente pantalla:
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/serverPrincipal.PNG)
 
@@ -22,11 +22,11 @@ Otra de las funcionalidades del servidor es poder ver los registros de archivos 
 
 De esta manera se mostrará el nombre del cliente, el archivo detectado como peligros y finalmente se muestran los hash de cada archivo.
 
-En el lado del Cliente, debemos ejecutar la clase "Client" o bien ejecutar todo el proyecto "Cliente" la cual nos despliega la siguiente pantalla:
+En el lado del Cliente, debemos ejecutar la clase "Client" la cual nos despliega la siguiente pantalla:
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientPrincipal.PNG)
 
-En esta debemos indicar la IP del servidor, la misma que el servidor digita en su ventana. Al pulsar "OK" se nos muestra la siguiente pantalla:
+Como paso numero uno debemos presionar el botón "INGRESAR"  indicar la IP del servidor. Al pulsar "OK" se nos muestra la siguiente pantalla:
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientIngresar2.PNG)
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientProgramar.PNG)
