@@ -10,11 +10,11 @@ Nuestro proyecto Detectando Virus está diseñado para usuarios que desean detec
 
 ## Detalles del funcionamiento de la aplicación.
 
-Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor especificamente la clase "Server" o bien darle ejecutar al proyecto "Servidor" el  cual nos despliega la siguiente pantalla:
+Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor específicamente la clase "Server" o bien darle ejecutar al proyecto "Servidor" el  cual nos despliega la siguiente pantalla:
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/8C.png)
 
-Debemos indicar la ip de nuestro servidor, o bien si deseamos correrlo de manera local ya sea para pruebas o algún otro uso local ingresamos la palabra "localhost". Podemos utilizar la ventana de comandos para verificar la IP. Si utilizamos Windows podemos ver la IP mediante el comando "ipconfig".
+De esta manera el servidor ya estará corriendo en nuestro sistema, esperando cualquier petición de un cliente para aceptarlo y quedar pendiente a las peticiones deseadas por el cliente. 
 
 Al confirmar el medio de comunicación se muestra la pantalla siguiente:
 
