@@ -34,13 +34,13 @@ Como paso numero uno debemos presionar el botón "INGRESAR". Al pulsarlo se nos 
 
 Se nos desplegará un espacio en el cual debemos ingresar nuestro nombre y la IP que se usaran para registrarnos y comunicarnos con el servidor. Una vez que ingresemos los datos pulsamos "Aceptar".
 
-Una vez que nos registramos en el servidor, pasamos al paso dos en donde podremos escanear nuestro equipo, para ello presionamos el botón "Escanear ahora" el cual permitirá escanear de manera automática nuestro equipo.
+Una vez que nos registramos en el servidor, pasamos al paso dos en donde podremos escanear nuestro equipo, para ello presionamos el botón "ESCANEAR AHORA" el cual permitirá escanear de manera automática nuestro equipo.
 
 Si queremos escanear nuestro dispositivo en una determinada fecha y hora presionamos "PROGRAMAR", el cual nos despliega el siguiente espacio:
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientProgramar.PNG)
 
-
+En este espacio, debemos ingresar la fecha y la hora en la que deseamos que empiece la revisión del sistema, una vez que completamos estos espacios pulsamos el botón "Aceptar" de esta manera nuestro sistema queda configurado para escanear nuestro equipo en una determinada fecha.
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetectado.PNG)
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetectado.PNG)
