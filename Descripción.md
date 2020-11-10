@@ -1,4 +1,4 @@
-# Detectando Virus 📤📥
+# 🦠 Detectando Virus 🦠
 
 ## Descripción. 📃
 Nuestro proyecto Detectando Virus está diseñado para usuarios que desean detectar en sus archivos la presencia de algún archivo malicioso. Este software le permite al cliente poder conectarse a un servidor, este le envía una lista de firmas que son consideradas peligrosas. El cliente al tener sus archivos, compara las firmas de estos con las firmas que le envía el servidor. Si alguna firma es detectada e estos archivos entonces el archivo es movido a un directorio aparte para que no contagie a los otros archivos del virus. El cliente envía la información de la firma detectada al servidor para que este lleve el control de estas detecciones.
