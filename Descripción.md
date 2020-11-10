@@ -6,7 +6,7 @@ Nuestro proyecto Detectando Virus está diseñado para usuarios que desean detec
 
 ## Esquema de base de Datos
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/esquema.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/Diag.PNG)
 
 ## Detalles del funcionamiento de la aplicación.
 
