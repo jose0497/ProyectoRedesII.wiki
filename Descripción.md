@@ -28,7 +28,7 @@ En el lado del Cliente, debemos ejecutar la clase "Client" o bien ejecutar todo 
 
 En esta debemos indicar la IP del servidor, la misma que el servidor digita en su ventana. Al pulsar "OK" se nos muestra la siguiente pantalla:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/client2Ingresar.PNG)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientIngresar2.PNG)
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientProgramar.PNG)
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetectado.PNG)
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetectado.PNG)
