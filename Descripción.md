@@ -26,9 +26,12 @@ En el lado del Cliente, debemos ejecutar la clase "Client" la cual nos despliega
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientPrincipal.PNG)
 
-Como paso numero uno debemos presionar el botón "INGRESAR"  indicar la IP del servidor. Al pulsar "OK" se nos muestra la siguiente pantalla:
+Como paso numero uno debemos presionar el botón "INGRESAR". Al pulsarlo se nos muestra la siguiente pantalla:
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientIngresar2.PNG)
+
+Se nos desplegará un espacio en el cual debemos ingresar nuestro nombre y la IP que se usaran para registrarnos y comunicarnos con el servidor. Una vez que ingresemos los datos pulsamos "Aceptar".
+
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientProgramar.PNG)
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetectado.PNG)
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetectado.PNG)
