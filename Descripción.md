@@ -12,7 +12,7 @@ Nuestro proyecto Detectando Virus está diseñado para usuarios que desean detec
 
 Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor específicamente la clase "Server" o bien darle ejecutar al proyecto "Servidor" el  cual nos despliega la siguiente pantalla:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/serverPrincipal.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/serverPrincipal.PNG)
 
 De esta manera el servidor ya estará corriendo en nuestro sistema, esperando cualquier petición de un cliente para aceptarlo y quedar pendiente a las peticiones deseadas por el cliente. 
 
@@ -30,8 +30,8 @@ En esta debemos indicar la IP del servidor, la misma que el servidor digita en s
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientIngresar.PNG)
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientProgramar.PNG)
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetecciones.PNG)
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetecciones.PNG)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetectado.PNG)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetectado.PNG)
 
 
 En esta pantalla anterior debemos indicar el nombre de usuario y contraseña para validar si existe ese usuario en el servidor. Si existe se muestra la siguiente pantalla:
