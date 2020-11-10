@@ -16,13 +16,11 @@ Lo primero que se debe realizar para el funcionamiento de la aplicación es ejec
 
 De esta manera el servidor ya estará corriendo en nuestro sistema, esperando cualquier petición de un cliente para aceptarlo y quedar pendiente a las peticiones deseadas por el cliente. 
 
-Al confirmar el medio de comunicación se muestra la pantalla siguiente:
+Otra de las funcionalidades del servidor es poder ver los registros de archivos detectados como potencialmente peligrosos por parte de los clientes, para ellos debe presionar el botón "VER DETECCIONES" y se desplegará la siguiente ventana:
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/1.png)
 
-Debemos agregar los clientes a los que le daremos almacenamiento en nuestro servidor. Por lo tanto, presionamos "Crear usuario". La misma nos despliega otra pantalla en la que registramos el cliente y seleccionamos la carpeta en donde se almacenarán los archivos de ese cliente en específico, una vez seleccionada la carpeta, el nombre y contraseña, podemos presionar el botón de registrar, para guardarlos datos. Podemos registrar los clientes que queramos. 
-
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/2.png)
+De esta manera se mostrará el nombre del cliente, el archivo detectado como peligros y finalmente se muestran los hash de cada archivo.
 
 En el lado del Cliente, debemos ejecutar la clase "Client" o bien ejecutar todo el proyecto "Cliente" la cual nos despliega la siguiente pantalla:
 
