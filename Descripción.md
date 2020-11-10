@@ -18,20 +18,20 @@ De esta manera el servidor ya estará corriendo en nuestro sistema, esperando cu
 
 Otra de las funcionalidades del servidor es poder ver los registros de archivos detectados como potencialmente peligrosos por parte de los clientes, para ellos debe presionar el botón "VER DETECCIONES" y se desplegará la siguiente ventana:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/serverDetecciones.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/serverDetecciones.PNG)
 
 De esta manera se mostrará el nombre del cliente, el archivo detectado como peligros y finalmente se muestran los hash de cada archivo.
 
 En el lado del Cliente, debemos ejecutar la clase "Client" o bien ejecutar todo el proyecto "Cliente" la cual nos despliega la siguiente pantalla:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientPrincipal.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientPrincipal.PNG)
 
 En esta debemos indicar la IP del servidor, la misma que el servidor digita en su ventana. Al pulsar "OK" se nos muestra la siguiente pantalla:
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientIngresar.PNG)
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientProgramar.png)
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetecciones.png)
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetecciones.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientProgramar.PNG)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetecciones.PNG)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetecciones.PNG)
 
 
 En esta pantalla anterior debemos indicar el nombre de usuario y contraseña para validar si existe ese usuario en el servidor. Si existe se muestra la siguiente pantalla:
