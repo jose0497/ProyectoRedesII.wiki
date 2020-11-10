@@ -1,4 +1,4 @@
-# FilesRepoJ&L 📤📥
+# Detectando Virus 📤📥
 
 ## Descripción. 📃
 Nuestro proyecto FilesRepoJ&L está diseñado para usuarios que requieren almacenar archivos de manera remota con el fin de tenerlos en un lugar seguro y poder accesarlos cuando los necesitemos. Este software permite almacenar cualquier tipo de archivo en el servidor. Para que el servidor le de un lugar específico de almacenamiento a cada cliente es necesario que este servidor realice el registro correspondiente de cada cliente. Esto lo implementamos utilizando una base de datos MySQL y que está alojada en un servidor de la Universidad de Costa Rica. Una vez el servidor tenga los clientes registrados entonces el cliente ya puede hacer peticiones. El cliente debe iniciar con un nombre de usuario y contraseña dadas por el servidor. Seguidamente el cliente debe seleccionar el archivo a subir y el servidor se encargará de asignarle una carpeta para el debido almacenamiento. El cliente puede seguir subiendo archivos o bien solicitar al servidor determinado archivo para alguna manipulación.
