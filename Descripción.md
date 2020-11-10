@@ -42,7 +42,7 @@ Si queremos escanear nuestro dispositivo en una determinada fecha y hora presion
 
 En este espacio, debemos ingresar la fecha y la hora en la que deseamos que empiece la revisión del sistema, una vez que completamos estos espacios pulsamos el botón "Aceptar" de esta manera nuestro sistema queda configurado para escanear nuestro equipo en una determinada fecha.
 
-Las siguientes dos imágenes muestran como el cliente interactúa con el servidor, para ello se muestran mensajes en la pantalla. Por otra parte le permite al usuario identificar que se detectó algún archivo malicioso o si por el contrario nuestro equipo está libre de infecciones.
+Las siguientes dos imágenes muestran como el cliente interactúa con el servidor, para ello se muestran mensajes en la pantalla. Por otra parte le permite al usuario identificar que se detectó algún archivo malicioso o si por el contrario su equipo está libre de infecciones.
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetectado.PNG)
 
