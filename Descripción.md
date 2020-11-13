@@ -48,4 +48,6 @@ Las siguientes dos imágenes muestran como el cliente interactúa con el servido
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetectado.PNG)
 
+## Referencia consultada
 
+https://stackoverflow.com/questions/49742217/python-socket-threading-tkinter-how-to-know-the-message-sender
